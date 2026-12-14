@@ -1,0 +1,35 @@
+{
+  "terms": [
+    "opencode", "OmniRoute", "faster-whisper", "stream_ctl.py", "voice_bridge.py",
+    "SKILL.md", "OmniRoute", "Kilo Gateway", "Nemotron", "Qwen", "Gemma",
+    "192.168.0.10", "kick.py", "yt_promo_bot.py", "llama-server", "faster-whisper",
+    "PyInstaller", "SAPI", "edge-tts", "Piper", "silero", "webrtcvad",
+    "Bobiță", "Big Pickle"
+  ],
+  "aliases": {
+    "omni root": "OmniRoute",
+    "omni ruta": "OmniRoute",
+    "chilo": "Kilo",
+    "kilo get": "kilo-gateway",
+    "cven": "Qwen",
+    "cwenu": "Qwen",
+    "gema": "Gemma",
+    "jema": "Gemma",
+    "stream control punct py": "stream_ctl.py",
+    "stream control py": "stream_ctl.py",
+    "voice bridge": "voice_bridge",
+    "voice bridge punct py": "voice_bridge",
+    "skill punct md": "SKILL",
+    "pai installer": "PyInstaller",
+    "piper tts": "Piper",
+    "silero vad": "silero",
+    "edge tts": "edge-tts",
+    "faster whisper": "faster-whisper",
+    "bobiță": "Big Pickle",
+    "bobița": "Big Pickle",
+    "bobita": "Big Pickle",
+    "bobită": "Big Pickle",
+    "bobiț": "Big Pickle",
+    "bobit": "Big Pickle"
+  }
+}

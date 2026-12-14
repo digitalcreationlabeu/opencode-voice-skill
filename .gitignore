@@ -1,0 +1,19 @@
+# secrets / local config
+config.json
+
+# runtime
+logs/
+__pycache__/
+*.pyc
+.venv/
+venv/
+models/
+voice_listen.lock
+last_gemini_audio*.pcm
+last_gemini_audio*.wav
+live_transcript.txt
+live_events.log
+live_status.txt
+chat_mirror.txt
+chat_live.html
+interactions.jsonl

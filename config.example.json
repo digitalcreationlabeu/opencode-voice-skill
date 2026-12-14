@@ -1,0 +1,72 @@
+{
+  "opencode": {
+    "state_file": "~/.local/state/opencode/service.json",
+    "session_title": "voice-live",
+    "session_id": "latest",
+    "directory": "",
+    "model": {
+      "id": "",
+      "providerID": ""
+    },
+    "agent": null,
+    "timeout_seconds": 300,
+    "auto_approve": "once",
+    "force_model": false
+  },
+  "stt": {
+    "engine": "auto",
+    "language": "ro",
+    "sample_rate": 16000,
+    "model": "base",
+    "models_dir": "models",
+    "compute_type": "int8",
+    "cpu_threads": 4,
+    "beam_size": 5,
+    "vad_filter": true,
+    "omniroute": {
+      "base_url": "http://127.0.0.1:20128/v1",
+      "api_key": "",
+      "model": "gemini/gemini-3.5-transcribe-live"
+    },
+    "gemini": {
+      "api_key": "",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "order": [
+      "gemini",
+      "local"
+    ]
+  },
+  "tts": {
+    "engine": "auto",
+    "lang": "ro",
+    "voice": "ro-RO-EmilNeural",
+    "rate": "+8%",
+    "max_sentences": 6,
+    "max_chars": 700,
+    "fallback": true,
+    "gemini_api_key": "",
+    "piper_model": ""
+  },
+  "bridge": {
+    "max_record_seconds": 30,
+    "ptt_key": "left alt",
+    "vad": {
+      "aggressiveness": 1,
+      "silence_ms": 800,
+      "min_speech_ms": 300,
+      "max_utterance_seconds": 25,
+      "energy_threshold": 180,
+      "warmup_ms": 900
+    }
+  },
+  "gemini_live": {
+    "model": "models/gemini-2.5-flash-native-audio-latest",
+    "voice": "Puck",
+    "system_instruction": "Raspunde in romana, foarte scurt. Daca utilizatorul cere o actiune pe calculator/proiect/fisiere/comenzi, apeleaza imediat opencode_ask cu un prompt scurt si direct. Nu explica mult.",
+    "input_rate": 16000,
+    "output_rate": 24000,
+    "tools": true,
+    "api_key": ""
+  }
+}
