@@ -1,16 +1,22 @@
 # Voice Skill for OpenCode (Gemini Live)
 
-A voice skill for [OpenCode](https://opencode.ai) that lets you control your coding session by voice using **Google Gemini Live** (native audio).
+Hands-free voice control for [OpenCode](https://opencode.ai): talk to your coding session using **Google Gemini Live** (native audio, realtime).
 
-> **Status:** active development. The skill may still have occasional bugs. Issues are fixed as they come up, and because the files are local, advanced users can also tweak or fix things themselves.
+Instead of only transcribing speech, this skill connects your microphone and speakers to Gemini Live and can **trigger actions in the active OpenCode session** (tool calling) — so you can drive real work by voice.
+
+**Website:** https://digitalcreationlab.eu  
+**Download / support page:** https://payhip.com/b/gczCD (RO) · https://payhip.com/b/VrENy (EN)  
+**Source:** https://github.com/digitalcreationlabeu/opencode-voice-skill
+
+> **Status:** active development. It may still have occasional bugs. Issues are fixed as they come up, and because the files are local, advanced users can also tweak or fix things themselves.
 
 ## What it does
 
-- **Push-to-talk / live voice control** for OpenCode from your terminal.
-- Uses **Gemini Live native audio** (microphone in, spoken responses out).
-- Can **send commands to the active OpenCode session** (tool calling) instead of just chatting.
-- Supports Romanian and English voice interaction (reply follows the user's spoken language).
-- Includes local helper scripts for Windows (`.cmd` / `.vbs` / PowerShell setup).
+- **Realtime voice control** for an OpenCode terminal session (push-to-talk / live talk).
+- **Gemini Live native audio**: microphone in, spoken responses out.
+- **Tool calling into OpenCode**: can send commands/messages to the active OpenCode session (not just chat).
+- **Bilingual**: Romanian and English (replies follow the spoken language).
+- **Local Windows scripts** included (`.cmd` / `.vbs` / PowerShell setup).
 
 ## Hotkeys
 
@@ -20,12 +26,12 @@ A voice skill for [OpenCode](https://opencode.ai) that lets you control your cod
 
 ## Requirements
 
-- Windows + Python 3.10+ (tested with local Python install)
-- OpenCode running locally
-- A Google Gemini API key (Gemini Live). You use **your own** key.
-- Audio devices (microphone + speakers)
+- Windows + Python 3.10+
+- [OpenCode](https://opencode.ai) running locally
+- A Google Gemini API key (Gemini Live) — **you use your own key**
+- Microphone + speakers
 
-Python packages (see `setup.ps1`): `websockets`, `sounddevice`, `numpy`, `keyboard` (and project deps used by the skill).
+Python packages (see `setup.ps1`): `websockets`, `sounddevice`, `numpy`, `keyboard` (plus project deps used by the skill).
 
 ## Quick setup (Windows)
 
@@ -54,6 +60,10 @@ Important fields:
 - `opencode.session_id` — use `"latest"` to target the latest session
 - `opencode.model` — leave empty to avoid forcing a model
 
+## How it works (short)
+
+`bridge.py` starts the voice loop → `gemini_live.py` handles realtime audio with Gemini Live → `voice_tools.py` / `occlient.py` expose actions that can control the active OpenCode session.
+
 ## Files
 
 - `bridge.py` — main entry point
@@ -69,6 +79,11 @@ Important fields:
 - `config.json` is gitignored; keep your keys local.
 - This project can control an OpenCode session by sending commands/messages — review behavior before using on sensitive projects.
 
+## Demo / updates
+
+- YouTube: https://www.youtube.com/@digitalcreationlabeu
+- Site: https://digitalcreationlab.eu
+
 ## License
 
-Choose a license before publishing (MIT is a common default). If you want, add a `LICENSE` file.
+See [LICENSE](./LICENSE).
