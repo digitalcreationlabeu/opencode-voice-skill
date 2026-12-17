@@ -1,4 +1,4 @@
-# Voice Skill (OpenCode / Claude Code / Codex) — Gemini Live
+# Voice Skill (OpenCode) — Gemini Live
 
 Free voice skill for talking to your coding agent with microphone + spoken replies.
 
@@ -20,7 +20,7 @@ This package includes:
 - On first run, the script checks for an existing Gemini key in:
   - local `config.json` (this folder)
   - environment variables: `GEMINI_API_KEY`, `GOOGLE_API_KEY`, `GOOGLE_GENERATIVE_AI_API_KEY`
-  - common local config files (if present): Gemini CLI (`~/.gemini/...`), OpenCode (`~/.config/opencode/...`), Claude (`~/.claude*`), Codex (`~/.codex/...`)
+  - common local config files (if present): Gemini CLI (`~/.gemini/...`), OpenCode (`~/.config/opencode/...`)
 - If no valid key is found, it asks you to paste your Gemini API key.
 - The key is validated, then saved **locally** in `config.json`:
   - `stt.gemini.api_key`
@@ -107,4 +107,4 @@ Edit `config.json` if needed:
 
 ## License / note
 
-Use your own Gemini API key and follow Google/OpenCode/Claude/Codex terms for the services you connect.
+Use your own Gemini API key and follow Google/OpenCode terms for the services you connect.

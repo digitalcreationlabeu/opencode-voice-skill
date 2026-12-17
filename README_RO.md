@@ -1,4 +1,4 @@
-# Voice Skill (OpenCode / Claude Code / Codex) — Gemini Live
+# Voice Skill (OpenCode) — Gemini Live
 
 Skill gratuit de voce pentru a vorbi cu agentul tău de coding (microfon + răspuns vocal).
 
@@ -20,7 +20,7 @@ Pachetul include:
 - La prima rulare, scriptul verifică dacă există deja o cheie Gemini în:
   - `config.json` local (din acest folder)
   - variabile de mediu: `GEMINI_API_KEY`, `GOOGLE_API_KEY`, `GOOGLE_GENERATIVE_AI_API_KEY`
-  - fișiere locale comune de configurare (dacă există): Gemini CLI (`~/.gemini/...`), OpenCode (`~/.config/opencode/...`), Claude (`~/.claude*`), Codex (`~/.codex/...`)
+  - fișiere locale comune de configurare (dacă există): Gemini CLI (`~/.gemini/...`), OpenCode (`~/.config/opencode/...`)
 - Dacă nu găsește o cheie validă, îți cere să lipești cheia Gemini API.
 - Cheia este validată, apoi salvată **local** în `config.json`:
   - `stt.gemini.api_key`
@@ -107,4 +107,4 @@ Editează `config.json` dacă e nevoie:
 
 ## Notă
 
-Folosește propria cheie Gemini API și respectă termenii serviciilor Google/OpenCode/Claude/Codex pe care le conectezi.
+Folosește propria cheie Gemini API și respectă termenii serviciilor Google/OpenCode pe care le conectezi.
