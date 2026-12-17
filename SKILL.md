@@ -1,6 +1,6 @@
 ---
 name: voice
-description: "Gemini Live voice talk for OpenCode CLI/Desktop workflows: realtime native audio STT+TTS with tool calling. Activates with F3 (talk start/stop), F4 mute. Automatically finds/saves Gemini API key from local config/env (OpenCode/Claude/Codex/Gemini) or asks once and stores it locally."
+description: "Gemini Live voice talk for OpenCode CLI/Desktop workflows: realtime native audio STT+TTS with tool calling. Activates with F3 (talk start/stop), F4 mute. Automatically finds/saves Gemini API key from local config/env (OpenCode/Gemini) or asks once and stores it locally."
 ---
 
 # Voice Talk (OpenCode CLI) — Gemini Live
@@ -21,7 +21,7 @@ python bridge.py talk
 First run:
 - checks local `config.json` for a Gemini API key
 - checks env vars (`GEMINI_API_KEY`, `GOOGLE_API_KEY`, `GOOGLE_GENERATIVE_AI_API_KEY`)
-- checks common local configs (Gemini/OpenCode/Claude/Codex) for an existing Gemini key
+- checks common local configs (Gemini/OpenCode) for an existing Gemini key
 - if no valid key is found, asks once, validates it, saves it locally in `config.json`
 
 ## Hotkeys
