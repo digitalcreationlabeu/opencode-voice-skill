@@ -1,4 +1,4 @@
-"""Gemini Live native audio talk (CLI) - same technique as OpenCode Desktop.
+C:\Users\user\Documents\Default Project"""Gemini Live native audio talk (CLI) - same technique as OpenCode Desktop.
 
 - WebSocket: Gemini Live BidiGenerateContent
 - Mic: PCM16 16kHz mono -> realtimeInput.audio
